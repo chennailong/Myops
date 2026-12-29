@@ -3,6 +3,7 @@
   "use strict";
 
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var isEn = (document.documentElement.lang || "zh").toLowerCase().indexOf("en") === 0;
 
   /* ---------- 工具 ---------- */
   function $(sel, root) { return (root || document).querySelector(sel); }
@@ -221,19 +222,33 @@
   }
 
   /* ---------- 首屏终端打字 ---------- */
-  var TERMINAL_SCRIPT = [
+  var TERMINAL_SCRIPT_ZH = [
     { cmd: "whoami" },
     { out: "12 年一线运维团队 · 从 200+ 台服务器到跨国云平台", cls: "t-out" },
     { cmd: "uname -a" },
-    { out: "Linux career-platform 6.1.0 #实战经验 x86_64 GNU/Linux", cls: "t-out" },
+    { out: "Linux career-platform 6.1.0 #一线实战 x86_64 GNU/Linux", cls: "t-out" },
     { cmd: "kubectl get nodes" },
     { out: "NAME           STATUS   ROLES            AGE   VERSION", cls: "t-out" },
     { out: "master-ha-01   Ready    control-plane    5y    v1.29", cls: "t-hi" },
     { out: "worker-01      Ready    <none>           5y    v1.29", cls: "t-out" },
     { out: "edge-node-01   Ready    edge             2y    v1.29", cls: "t-out" },
-    { cmd: "echo '下一步：从你开始'" },
-    { out: "下一步：从你开始", cls: "t-ok" }
+    { cmd: "echo '下一步，从你开始'" },
+    { out: "下一步，从你开始", cls: "t-ok" }
   ];
+  var TERMINAL_SCRIPT_EN = [
+    { cmd: "whoami" },
+    { out: "Linux ops team · 12 years on the front line", cls: "t-out" },
+    { cmd: "uname -a" },
+    { out: "Linux career-platform 6.1.0 #hands-on x86_64 GNU/Linux", cls: "t-out" },
+    { cmd: "kubectl get nodes" },
+    { out: "NAME           STATUS   ROLES            AGE   VERSION", cls: "t-out" },
+    { out: "master-ha-01   Ready    control-plane    5y    v1.29", cls: "t-hi" },
+    { out: "worker-01      Ready    <none>           5y    v1.29", cls: "t-out" },
+    { out: "edge-node-01   Ready    edge             2y    v1.29", cls: "t-out" },
+    { cmd: "echo 'Next up: your move'" },
+    { out: "Next up: your move", cls: "t-ok" }
+  ];
+  var TERMINAL_SCRIPT = isEn ? TERMINAL_SCRIPT_EN : TERMINAL_SCRIPT_ZH;
 
   function initTerminal() {
     var body = $("#terminalBody");
@@ -344,9 +359,9 @@
       btn.addEventListener("click", function () {
         var text = btn.getAttribute("data-copy");
         copyText(text).then(function () {
-          showToast("微信号已复制，打开微信添加好友吧");
+          showToast(isEn ? "WeChat ID copied — open WeChat to add us" : "微信号已复制，打开微信添加好友吧");
         }).catch(function () {
-          showToast("复制失败，请手动复制：" + text);
+          showToast((isEn ? "Copy failed, please copy manually: " : "复制失败，请手动复制：") + text);
         });
       });
     });

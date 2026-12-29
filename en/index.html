@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Mashang Ops · Linux Operations Engineering Team | Advisory &amp; Hands-on Training</title>
+  <meta name="description" content="We are a Linux operations engineering team with 12 years of frontline experience. We offer project advisory, architecture reviews, and hands-on training, and share what real production operations looks like.">
+  <meta name="keywords" content="Linux operations, ops engineering team, SRE, DevOps, Kubernetes, monitoring, security operations, database operations, project advisory">
+  <link rel="canonical" href="https://985cn.cn/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://985cn.cn/">
+  <link rel="alternate" hreflang="en" href="https://985cn.cn/en/">
+  <link rel="alternate" hreflang="x-default" href="https://985cn.cn/">
+  <meta property="og:title" content="Mashang Ops · Linux Operations Engineering Team">
+  <meta property="og:description" content="Keeping systems running, passing on the craft. Project advisory, architecture reviews, and hands-on training.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://985cn.cn/en/">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Mashang Ops">
+        <span class="brand-mark">&gt;_</span>
+        <span class="brand-text">Mashang Ops<small>LINUX OPS ENGINEERING TEAM</small></span>
+      </a>
+      <nav class="nav" id="siteNav" aria-label="Main navigation">
+        <a href="index.html#what">Overview</a>
+        <a href="index.html#jobs">Disciplines</a>
+        <a href="courses.html">Courses</a>
+        <a href="projects.html">Case Studies</a>
+        <a href="index.html#team">Team</a>
+        <a class="nav-cta" href="index.html#contact">Get in Touch</a>
+      </nav>
+      <div class="lang-switch" aria-label="Language">
+        <a href="../index.html" lang="zh-CN">中</a>
+        <a class="active" href="index.html" lang="en">EN</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="hero-badge"><span class="dot"></span>Linux ops engineering team · 12 years on the front line</span>
+        <h1>Keeping systems running,<br><span class="gradient-text">passing on the craft</span></h1>
+        <p class="hero-lead">We're a Linux operations team with twelve years on the front line, with clients across automotive, medical technology, telecom, and retail. Our day job is keeping production systems stable and secure. Alongside that, we turn what we've learned into courses for people who want to break into the field.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="projects.html">See Our Work</a>
+          <a class="btn btn-ghost" href="#contact">Talk to Us</a>
+        </div>
+        <ul class="hero-points">
+          <li>Project advisory</li>
+          <li>Architecture review</li>
+          <li>Hands-on training</li>
+          <li>One-on-one guidance</li>
+        </ul>
+      </div>
+      <div class="terminal" aria-hidden="true">
+        <div class="terminal-bar">
+          <i></i><i></i><i></i>
+          <span class="terminal-title">ops-team — bash</span>
+        </div>
+        <div class="terminal-body" id="terminalBody"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Stats ===== -->
+  <div class="stats-band">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat reveal">
+          <div class="stat-num" data-count="12" data-suffix="+">0</div>
+          <div class="stat-label">Years on the front line</div>
+        </div>
+        <div class="stat reveal reveal-delay-1">
+          <div class="stat-num" data-count="200" data-suffix="+">0</div>
+          <div class="stat-label">Servers in a single project</div>
+        </div>
+        <div class="stat reveal reveal-delay-2">
+          <div class="stat-num" data-count="6" data-suffix="">0</div>
+          <div class="stat-label">Industries served</div>
+        </div>
+        <div class="stat reveal reveal-delay-3">
+          <div class="stat-num" data-count="7" data-suffix="×24">0</div>
+          <div class="stat-label">Reliability coverage</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== What is Ops ===== -->
+  <section class="section" id="what">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">01 / WHAT IS OPS</span>
+        <h2>What is <span class="gradient-text">Linux operations</span>?</h2>
+      </div>
+      <div class="what-grid">
+        <div class="what-copy reveal">
+          <p>Banks, carriers, and every app on your phone run on Linux servers. Operations engineers are the people who keep those systems running: <strong>deploying services, building monitoring, handling incidents, hardening security, and automating whatever can be automated</strong>.</p>
+          <p>And this is a hands-on craft. A degree is a starting point, not a verdict — <strong>what counts is whether you can solve real production problems</strong>.</p>
+          <div class="analogy">
+            <b>Think of it this way:</b> if a business is traffic on a highway, developers build the cars and ops crews keep the road open — inspecting, guiding, and clearing obstacles so every trip arrives safely.
+          </div>
+        </div>
+        <div class="salary-panel reveal reveal-delay-1">
+          <h3>Pay &amp; Outlook</h3>
+          <p class="note">Reference ranges based on public job postings in tier-one and new tier-one Chinese cities. Actual pay varies by city, skills, and experience.</p>
+          <div class="salary-rows">
+            <div class="salary-row">
+              <span class="level">Junior</span>
+              <span class="bar"><i data-width="28"></i></span>
+              <span class="range">¥6–10K</span>
+            </div>
+            <div class="salary-row">
+              <span class="level">Mid-level</span>
+              <span class="bar"><i data-width="50"></i></span>
+              <span class="range">¥12–20K</span>
+            </div>
+            <div class="salary-row">
+              <span class="level">Senior / SRE</span>
+              <span class="bar"><i data-width="74"></i></span>
+              <span class="range">¥25–35K</span>
+            </div>
+            <div class="salary-row">
+              <span class="level">Architect</span>
+              <span class="bar"><i data-width="100"></i></span>
+              <span class="range">¥35–50K</span>
+            </div>
+          </div>
+          <div class="career-path">
+            <h4>Typical career path</h4>
+            <div class="career-flow">
+              <span>Ops Engineer</span><em>→</em>
+              <span>Senior Engineer</span><em>→</em>
+              <span class="hot">SRE / DevOps</span><em>→</em>
+              <span class="hot">Ops Architect</span><em>/</em>
+              <span>Eng. Manager</span>
+            </div>
+          </div>
+          <p class="panel-foot">Cloud adoption, domestic IT modernization, and AI infrastructure keep demand strong for engineers who pair Linux fundamentals with cloud-native skills.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">02 / WHAT WE DO</span>
+        <h2>Ops is our day job. <span class="gradient-text">Teaching is what we give back.</span></h2>
+        <p>Our core work is production operations and reliability engineering. For teams and individuals who need it, we also offer structured training and advisory.</p>
+      </div>
+      <div class="audience-grid">
+        <div class="card audience-card reveal">
+          <div class="ico">🤝</div>
+          <h3>Project Advisory</h3>
+          <p>Architecture reviews, capacity planning, incident handling, and reliability programs — short- or long-term, as needed.</p>
+        </div>
+        <div class="card audience-card reveal reveal-delay-1">
+          <div class="ico">🧭</div>
+          <h3>Architecture Review</h3>
+          <p>Reviews and hands-on guidance for high availability, monitoring, security, and containerization projects.</p>
+        </div>
+        <div class="card audience-card reveal reveal-delay-2">
+          <div class="ico">🎓</div>
+          <h3>Team Training</h3>
+          <p>Custom in-house training for engineering teams, built around real production scenarios.</p>
+        </div>
+        <div class="card audience-card reveal reveal-delay-3">
+          <div class="ico">📚</div>
+          <h3>One-on-One Mentoring</h3>
+          <p>Structured courses and personal guidance for graduates, career switchers, and working engineers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Disciplines ===== -->
+  <section class="section" id="jobs">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">03 / DISCIPLINES</span>
+        <h2>The ops landscape: <span class="gradient-text">eight tracks</span>, and one step beyond</h2>
+        <p>Operations isn't "fixing computers." It's a structured profession, with a distinct toolset and growth path for every track.</p>
+      </div>
+      <div class="jobs-grid">
+        <a class="card job-card reveal" href="courses.html#sys">
+          <div class="job-top">
+            <span class="job-ico">🖥️</span>
+            <h3>System Ops<span class="en">SYSTEM OPS</span></h3>
+          </div>
+          <p>The foundation: Linux administration, tuning, and automation.</p>
+          <div class="tags"><span class="tag">Linux</span><span class="tag">Shell</span><span class="tag">Performance</span></div>
+          <span class="job-link">View course</span>
+        </a>
+        <a class="card job-card reveal reveal-delay-1" href="courses.html#network">
+          <div class="job-top">
+            <span class="job-ico">🌐</span>
+            <h3>Network Ops<span class="en">NETWORK OPS</span></h3>
+          </div>
+          <p>Owning the data path: protocols, firewalls, packet-level troubleshooting.</p>
+          <div class="tags"><span class="tag">TCP/IP</span><span class="tag">Firewalls</span><span class="tag">Packet Analysis</span></div>
+          <span class="job-link">View course</span>
+        </a>
+        <a class="card job-card reveal reveal-delay-2" href="courses.html#security">
+          <div class="job-top">
+            <span class="job-ico">🛡️</span>
+            <h3>Security Ops<span class="en">SECURITY OPS</span></h3>
+          </div>
+          <p>Protecting systems and data: hardening, scanning, and incident response.</p>
+          <div class="tags"><span class="tag">Hardening</span><span class="tag">Scanning</span><span class="tag">Incident Response</span></div>
+          <span class="job-link">View course</span>
+        </a>
+        <a class="card job-card reveal" href="courses.html#host">
+          <div class="job-top">
+            <span class="job-ico">⚙️</span>
+            <h3>Host Ops<span class="en">HOST OPS</span></h3>
+          </div>
+          <p>Managing hardware, virtualization, and data-center resources.</p>
+          <div class="tags"><span class="tag">VMware</span><span class="tag">KVM</span><span class="tag">Hardware</span></div>
+          <span class="job-link">View course</span>
+        </a>
+        <a class="card job-card reveal reveal-delay-1" href="courses.html#monitor">
+          <div class="job-top">
+            <span class="job-ico">📊</span>
+            <h3>Monitoring Ops<span class="en">MONITORING OPS</span></h3>
+          </div>
+          <p>Making systems observable: metrics, logs, and alerting.</p>
+          <div class="tags"><span class="tag">Zabbix</span><span class="tag">Prometheus</span><span class="tag">Grafana</span></div>
+          <span class="job-link">View course</span>
+        </a>
+        <a class="card job-card reveal reveal-delay-2" href="courses.html#container">
+          <div class="job-top">
+            <span class="job-ico">📦</span>
+            <h3>Container Ops<span class="en">CONTAINER OPS</span></h3>
+          </div>
+          <p>Cloud-native core: Docker and Kubernetes at scale.</p>
+          <div class="tags"><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Helm</span></div>
+          <span class="job-link">View course</span>
+        </a>
+        <a class="card job-card reveal" href="courses.html#middleware">
+          <div class="job-top">
+            <span class="job-ico">🧩</span>
+            <h3>Middleware Ops<span class="en">MIDDLEWARE OPS</span></h3>
+          </div>
+          <p>Traffic, caching, and messaging behind high-concurrency systems.</p>
+          <div class="tags"><span class="tag">Nginx</span><span class="tag">Redis</span><span class="tag">Kafka</span></div>
+          <span class="job-link">View course</span>
+        </a>
+        <a class="card job-card reveal reveal-delay-1" href="courses.html#database">
+          <div class="job-top">
+            <span class="job-ico">🗄️</span>
+            <h3>Database Ops<span class="en">DATABASE OPS</span></h3>
+          </div>
+          <p>Keeping data safe and services up.</p>
+          <div class="tags"><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">Backup &amp; Recovery</span></div>
+          <span class="job-link">View course</span>
+        </a>
+        <a class="card job-card reveal reveal-delay-2" href="courses.html#sre">
+          <div class="job-top">
+            <span class="job-ico">☁️</span>
+            <h3>Cloud Native &amp; SRE<span class="en">ADVANCED PATH</span></h3>
+          </div>
+          <p>Cloud platforms, CI/CD, and reliability engineering.</p>
+          <div class="tags"><span class="tag">AWS</span><span class="tag">CI/CD</span><span class="tag">SRE</span></div>
+          <span class="job-link">View course</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Learning path ===== -->
+  <section class="section section-alt" id="roadmap">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">04 / LEARNING PATH</span>
+        <h2>Three stages, from a single server to <span class="gradient-text">cloud-native platforms</span></h2>
+        <p>Drawn from production work. Every stage includes hands-on labs and case reviews.</p>
+      </div>
+      <div class="roadmap">
+        <div class="card stage reveal">
+          <div class="stage-no">STAGE 01</div>
+          <h3>Foundations</h3>
+          <p>Get the basics right first.</p>
+          <ul>
+            <li>Linux installation and filesystems</li>
+            <li>Users, permissions, and processes</li>
+            <li>Storage and package management</li>
+            <li>TCP/IP and network troubleshooting</li>
+            <li>Shell scripting</li>
+          </ul>
+        </div>
+        <div class="card stage reveal reveal-delay-1">
+          <div class="stage-no">STAGE 02</div>
+          <h3>Architecture in Practice</h3>
+          <p>From one server to a cluster: building high-availability platforms.</p>
+          <ul>
+            <li>Nginx reverse proxy and tuning</li>
+            <li>Keepalived + HAProxy / LVS high availability</li>
+            <li>Zabbix / Prometheus monitoring</li>
+            <li>MySQL replication and Redis operations</li>
+            <li>Logging, backup, and disaster recovery</li>
+          </ul>
+        </div>
+        <div class="card stage reveal reveal-delay-2">
+          <div class="stage-no">STAGE 03</div>
+          <h3>Cloud Native &amp; Security</h3>
+          <p>What senior roles are looking for.</p>
+          <ul>
+            <li>Kubernetes high-availability clusters</li>
+            <li>Helm / Harbor artifact management</li>
+            <li>Jenkins + GitLab CI/CD pipelines</li>
+            <li>Hands-on AWS / Alibaba Cloud</li>
+            <li>Security hardening and incident response</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modes">
+        <div class="card mode-card reveal">
+          <span class="mode-badge">Full-time</span>
+          <div>
+            <h3>Intensive · weekdays</h3>
+            <p>Finish one track in 3–4 months, Monday to Friday. Best for those with time to commit.</p>
+          </div>
+        </div>
+        <div class="card mode-card reveal reveal-delay-1">
+          <span class="mode-badge">Part-time</span>
+          <div>
+            <h3>Working or studying · steady pace</h3>
+            <p>Evenings and weekends, 4–6 months. Built for working professionals and students.</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:36px;" class="reveal">
+        <a class="btn btn-primary" href="courses.html">Explore the Courses</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Case studies ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">05 / CASE STUDIES</span>
+        <h2>The projects we've run are <span class="gradient-text">the cases we teach</span></h2>
+        <p>Every case below is anonymized — no client names, no sensitive details.</p>
+      </div>
+      <div class="cases-grid">
+        <div class="card case-card reveal">
+          <div class="case-tag">CASE 01 · AUTOMOTIVE</div>
+          <h3>Digital Key Platform · German Premium Automaker (BBA)</h3>
+          <div class="case-sub">2022 – 2025 · Cross-border cloud operations</div>
+          <p class="desc">The China-region backend of a digital key service on AWS EKS, integrated with Apple, Huawei, and major Android OEMs — supported across teams in China and Germany under ITSM workflows.</p>
+          <div class="case-stack">AWS · EKS · PostgreSQL · EFK · ITSM</div>
+        </div>
+        <div class="card case-card reveal reveal-delay-1">
+          <div class="case-tag">CASE 02 · MEDTECH</div>
+          <h3>CGM Platform · Listed Medical Device Company</h3>
+          <div class="case-sub">2025 – 2026 · SRE · 24/7 coverage</div>
+          <p class="desc">A continuous glucose monitoring system on K3s edge clusters with Bluetooth device integration: monitoring and on-call procedures, an overseas AWS deployment plan, and security hardening for hospital networks.</p>
+          <div class="case-stack">K3s · Ubuntu · Prometheus · Grafana</div>
+        </div>
+        <div class="card case-card reveal reveal-delay-2">
+          <div class="case-tag">CASE 03 · TELECOM</div>
+          <h3>Contact-Center Platform · Provincial Carrier</h3>
+          <div class="case-sub">2015 – 2017 · 200+ servers</div>
+          <p class="desc">High-availability architecture for a hotline platform: Keepalived + HAProxy + Nginx, Kubernetes-based containerization, and end-to-end monitoring.</p>
+          <div class="case-stack">HAProxy · Kubernetes · Zabbix · Shell</div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:36px;" class="reveal">
+        <a class="btn btn-ghost" href="projects.html">See All Case Studies</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Team ===== -->
+  <section class="section section-alt" id="team">
+    <div class="container team-wrap">
+      <div class="team-copy reveal">
+        <span class="eyebrow">06 / THE TEAM</span>
+        <h2 style="font-size:clamp(26px,3.2vw,36px);font-weight:800;letter-spacing:-0.02em;line-height:1.3;margin-bottom:18px;">A Linux ops team with<br><span class="gradient-text">twelve years on the front line</span></h2>
+        <p>Since 2014 we've worked across higher-education ERP, telecom, retail, environmental IoT, automotive, and medical devices — from physical data centers to public cloud and cloud-native platforms.</p>
+        <p>Operations is our profession; teaching grew out of it naturally. The architecture decisions and incidents from those years became our course material, so newcomers can skip the detours we took.</p>
+      </div>
+      <div class="team-facts reveal reveal-delay-1">
+        <div class="fact"><b>12+</b><span>Years on the front line</span></div>
+        <div class="fact"><b>RHCE</b><span>Certified core members</span></div>
+        <div class="fact"><b>6</b><span>Industries served</span></div>
+        <div class="fact"><b>200+</b><span>Servers in a single project</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">07 / FAQ</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item reveal">
+          <summary>Can I start from zero?</summary>
+          <div class="faq-body">Yes. Courses begin with Linux fundamentals and build up in stages. As long as you can put in consistent time, you'll be able to keep up.</div>
+        </details>
+        <details class="faq-item reveal">
+          <summary>What formats do you offer?</summary>
+          <div class="faq-body">Full-time and part-time. Full-time runs on weekdays over three to four months; part-time uses evenings and weekends over four to six months. Both include live sessions, recordings, and hands-on labs.</div>
+        </details>
+        <details class="faq-item reveal">
+          <summary>Is the material original?</summary>
+          <div class="faq-body">Yes. Every lesson is written and recorded by our team based on real operations work. Where public technology is covered, we follow the official documentation.</div>
+        </details>
+        <details class="faq-item reveal">
+          <summary>What roles will I be ready for?</summary>
+          <div class="faq-body">Junior to mid-level ops and DevOps roles: system deployment, monitoring and alerting, containerized releases, and everyday incident handling.</div>
+        </details>
+        <details class="faq-item reveal">
+          <summary>Do you guarantee a job?</summary>
+          <div class="faq-body">No. We offer resume and interview coaching plus market insight. Outcomes depend on your own effort and the market.</div>
+        </details>
+        <details class="faq-item reveal">
+          <summary>How do I sign up?</summary>
+          <div class="faq-body">Message us on WeChat to confirm a track and format. Payment is handled through Xianyu or Taobao with buyer protection.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section" id="contact" style="padding-top:0;">
+    <div class="container">
+      <div class="contact-panel reveal">
+        <div class="contact-copy">
+          <span class="eyebrow">08 / CONTACT</span>
+          <h2>Tell us<br>what you need</h2>
+          <p>Whether you need help keeping a system reliable or advice on a learning path, reach out and we'll give you a straight answer.</p>
+        </div>
+        <div class="wechat-card">
+          <div class="wechat-label">WECHAT · WECHAT ID</div>
+          <div class="wechat-id">13062500490</div>
+          <button class="btn btn-primary" type="button" data-copy="13062500490">Copy WeChat ID</button>
+          <ul class="wechat-steps">
+            <li><b>01</b><span>Copy the WeChat ID above</span></li>
+            <li><b>02</b><span>Open WeChat and search the number</span></li>
+            <li><b>03</b><span>Add a note about what you need</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">&gt;_</span>
+          <span class="brand-text">Mashang Ops<small>LINUX OPS ENGINEERING TEAM</small></span>
+        </a>
+        <p>Operations is our profession; teaching is how we give back. We keep systems running and pass on what we know.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html#what">Overview</a></li>
+          <li><a href="index.html#jobs">Disciplines</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="projects.html">Case Studies</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Popular tracks</h4>
+        <ul>
+          <li><a href="courses.html#container">Container Ops · K8s</a></li>
+          <li><a href="courses.html#monitor">Monitoring Ops</a></li>
+          <li><a href="courses.html#security">Security Ops</a></li>
+          <li><a href="courses.html#database">Database Ops</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span class="js-year">2026</span> Mashang Ops v1.3 · 985cn.cn / 211cn.cn</p>
+      <p>All case studies are anonymized. Salary figures are for reference only.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -4,12 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#ffffff">
-  <title>项目案例 · 一线运维团队做过的那些大型项目 | 码上运维</title>
-  <meta name="description" content="12 年一线运维团队的真实项目案例：BBA 某国际车企数字钥匙平台、上市医疗器械企业动态血糖平台、省级运营商呼叫中心、大型连锁零售集团、环保物联网边缘计算平台等（均已脱敏）。">
-  <meta name="keywords" content="运维项目案例,运维实战,K8s项目,AWS运维,车企数字钥匙,物联网运维,SRE案例">
+  <title>项目案例 · 十二年一线运维实践（已脱敏） | 码上运维</title>
+  <meta name="description" content="码上运维团队十二年一线项目实践：BBA 某国际车企数字钥匙平台、上市医疗器械企业动态血糖平台、省级运营商呼叫中心、大型连锁零售、环保物联网边缘计算等，均已脱敏。">
+  <meta name="keywords" content="运维项目案例,K8s,AWS运维,车企数字钥匙,物联网运维,SRE案例,运维顾问">
   <link rel="canonical" href="https://985cn.cn/projects.html">
-  <meta property="og:title" content="项目案例 | 码上运维">
-  <meta property="og:description" content="我们做过的项目，就是你课堂上的案例。全部脱敏，不涉及客户敏感信息。">
+  <link rel="alternate" hreflang="zh-CN" href="https://985cn.cn/projects.html">
+  <link rel="alternate" hreflang="en" href="https://985cn.cn/en/projects.html">
+  <link rel="alternate" hreflang="x-default" href="https://985cn.cn/projects.html">
+  <meta property="og:title" content="项目案例 · 十二年一线运维实践 | 码上运维">
+  <meta property="og:description" content="做过的项目，就是带教中的案例。全部脱敏，不涉及客户敏感信息。">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -19,16 +22,20 @@
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="码上运维">
         <span class="brand-mark">&gt;_</span>
-        <span class="brand-text">码上运维<small>LINUX OPS COMMUNITY</small></span>
+        <span class="brand-text">码上运维<small>LINUX OPS ENGINEERING TEAM</small></span>
       </a>
       <nav class="nav" id="siteNav" aria-label="主导航">
-        <a href="index.html#what">运维是什么</a>
-        <a href="index.html#jobs">运维分类</a>
-        <a href="courses.html">课程体系</a>
+        <a href="index.html#what">运维认知</a>
+        <a href="index.html#jobs">运维版图</a>
+        <a href="courses.html">实战课程</a>
         <a class="active" href="projects.html">项目案例</a>
         <a href="index.html#team">关于团队</a>
-        <a class="nav-cta" href="#contact">加微信咨询</a>
+        <a class="nav-cta" href="#contact">技术交流</a>
       </nav>
+      <div class="lang-switch" aria-label="语言切换">
+        <a class="active" href="projects.html" lang="zh-CN">中</a>
+        <a href="en/projects.html" lang="en">EN</a>
+      </div>
       <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -38,8 +45,8 @@
   <section class="page-hero">
     <div class="container">
       <span class="eyebrow">CASE STUDIES</span>
-      <h1>我们做过的项目，<br>就是<span class="gradient-text">你课堂上的案例</span></h1>
-      <p>从物理机房到公有云，从 200+ 台服务器到跨国协作——所有案例均已脱敏处理，不出现任何客户名称、内部系统名与敏感数据。</p>
+      <h1>十二年一线实践<br><span class="gradient-text">均经脱敏呈现</span></h1>
+      <p>从物理机房到公有云，从 200+ 台服务器到跨国协作。以下案例均已脱敏处理，不出现客户名称、内部系统名与敏感数据。</p>
     </div>
   </section>
 
@@ -52,23 +59,23 @@
           <h2>BBA 某国际车企 · 数字钥匙平台</h2>
           <span class="project-year">2022 – 2025</span>
         </div>
-        <div class="project-role">跨国云平台运维 · 技术对接 · 中国区项目负责人（PO）角色</div>
+        <div class="project-role">跨国云平台运维 · 技术对接 · 中国区项目负责人（PO）</div>
         <div class="project-body">
           <div class="project-block">
             <h4>背景与挑战</h4>
             <ul>
-              <li>中国区数字钥匙业务运行在 AWS 云端，需要与海外总部协同完成本地化技术方案</li>
-              <li>对接 Apple、华为及主流安卓手机厂商的设备与证书体系，推进立项与版本迭代</li>
-              <li>需要满足严格的合规、安全与 ITSM 工单流程要求</li>
+              <li>中国区数字钥匙业务运行于 AWS 云端，需与海外总部协同完成本地化技术方案</li>
+              <li>对接 Apple、华为及主流安卓厂商的设备与证书体系，推进立项与版本迭代</li>
+              <li>须满足严格的合规、安全与 ITSM 工单流程要求</li>
             </ul>
           </div>
           <div class="project-block">
             <h4>我们的工作</h4>
             <ul>
-              <li>维护 AWS 环境：EKS 集群、PostgreSQL、Secrets、VPC、CloudWatch 监控</li>
-              <li>基于 EFK 的日志采集与问题定位，保障 7×24 业务稳定运行</li>
-              <li>制定中国区技术实施方案与集成方案，跨时区与海外总部、国内厂商高效协作</li>
-              <li>负责中国市场系统环境与客诉问题的快速响应和技术排查</li>
+              <li>维护 AWS 环境：EKS 集群、PostgreSQL、Secrets、VPC 与 CloudWatch 监控</li>
+              <li>基于 EFK 的日志采集与问题定位，保障 7×24 稳定运行</li>
+              <li>制定中国区技术实施方案与集成方案，跨时区与海外总部、国内厂商协作</li>
+              <li>负责中国市场系统环境与客诉问题的快速响应与技术排查</li>
             </ul>
           </div>
         </div>
@@ -89,8 +96,8 @@
             <h4>背景与挑战</h4>
             <ul>
               <li>动态血糖监测系统连接院内系统与蓝牙设备，对实时性与稳定性要求极高</li>
-              <li>需要从零建立运维规范、监控巡检与 7×24 值班制度</li>
-              <li>业务出海，需要同步建设海外云运维体系</li>
+              <li>需从零建立运维规范、监控巡检与 7×24 值班制度</li>
+              <li>业务出海，需同步建设海外云运维体系</li>
             </ul>
           </div>
           <div class="project-block">
@@ -98,7 +105,7 @@
             <ul>
               <li>调研 K3s + 中间件 + Ubuntu 架构，落地持久化存储与一键部署方案</li>
               <li>建立 Prometheus + Grafana + 钉钉告警的监控巡检体系与 7×24 值班制度</li>
-              <li>制定蓝牙设备对接方案，主导院内安全漏洞修复与加固执行</li>
+              <li>制定蓝牙设备对接方案，主导院内安全漏洞修复与加固</li>
               <li>协助建设海外 AWS 云运维体系与部署方案</li>
             </ul>
           </div>
@@ -119,9 +126,9 @@
           <div class="project-block">
             <h4>背景与挑战</h4>
             <ul>
-              <li>省级热线类核心业务，高并发、高可用要求极高</li>
-              <li>200+ 台服务器规模，接入层与监控体系需要整体规划</li>
-              <li>需要在不中断业务的前提下推进容器化改造</li>
+              <li>省级热线类核心业务，高并发与高可用要求极高</li>
+              <li>200+ 台服务器规模，接入层与监控体系需整体规划</li>
+              <li>须在不中断业务的前提下推进容器化改造</li>
             </ul>
           </div>
           <div class="project-block">
@@ -151,8 +158,8 @@
             <h4>背景与挑战</h4>
             <ul>
               <li>零售业务遍布多省门店，生产环境服务器 200+ 台</li>
-              <li>接入层与发布流程老旧，故障排查效率低</li>
-              <li>对外业务，安全漏洞与入侵风险需要常态化治理</li>
+              <li>接入层与发布流程陈旧，故障排查效率低</li>
+              <li>对外业务，安全漏洞与入侵风险需常态化治理</li>
             </ul>
           </div>
           <div class="project-block">
@@ -181,8 +188,8 @@
           <div class="project-block">
             <h4>背景与挑战</h4>
             <ul>
-              <li>环保监测设备分布在各地，边缘节点数量多、网络环境复杂</li>
-              <li>应用需要从中心云延伸到边缘侧，实现统一调度与自动发布</li>
+              <li>环保监测设备分布于各地，边缘节点数量多、网络环境复杂</li>
+              <li>应用需从中心云延伸至边缘侧，实现统一调度与自动发布</li>
               <li>消息、视频流与业务数据链路多，保障难度大</li>
             </ul>
           </div>
@@ -213,7 +220,7 @@
             <h4>背景与挑战</h4>
             <ul>
               <li>面向多所高校的 ERP 系统部署，节奏紧、环境差异大</li>
-              <li>需要统一架构标准，降低后续运维成本</li>
+              <li>需统一架构标准，降低后续运维成本</li>
             </ul>
           </div>
           <div class="project-block">
@@ -231,7 +238,7 @@
       </article>
 
       <div class="disclaimer reveal">
-        以上项目涉及的企业名称、系统名称与业务数据均已脱敏处理，仅用于展示技术方案与运维方法论，不涉及任何客户商业秘密。
+        以上项目涉及的企业名称、系统名称与业务数据均已脱敏，仅用于说明技术方案与运维方法，不涉及任何客户商业秘密。
       </div>
     </div>
   </section>
@@ -242,17 +249,17 @@
       <div class="contact-panel reveal">
         <div class="contact-copy">
           <span class="eyebrow">CONTACT</span>
-          <h2>想听更细的项目复盘？<br>加微信聊</h2>
-          <p>每个项目背后都有大量可以讲一天的细节：怎么扛住大促流量、怎么在跨国团队中推进方案、怎么从零搭一套监控。这些都会成为你课堂上最生动的教材。备注「运维咨询」，免费领取《Linux 运维学习路线图》与课程大纲。</p>
+          <h2>想了解项目细节，<br>或探讨你的系统问题</h2>
+          <p>项目中的取舍与复盘，往往比结论更有价值。无论是系统稳定性方面的顾问需求，还是技术交流，欢迎直接沟通。</p>
         </div>
         <div class="wechat-card">
-          <div class="wechat-label">WECHAT · 微信咨询</div>
+          <div class="wechat-label">WECHAT · 微信</div>
           <div class="wechat-id">13062500490</div>
           <button class="btn btn-primary" type="button" data-copy="13062500490">复制微信号</button>
           <ul class="wechat-steps">
             <li><b>01</b><span>点击上方按钮复制微信号</span></li>
-            <li><b>02</b><span>打开微信 → 添加朋友 → 搜索该号码</span></li>
-            <li><b>03</b><span>备注「运维咨询」，领取学习资料</span></li>
+            <li><b>02</b><span>打开微信，搜索该号码添加朋友</span></li>
+            <li><b>03</b><span>备注来意，便于沟通</span></li>
           </ul>
         </div>
       </div>
@@ -264,16 +271,16 @@
       <div class="footer-brand">
         <a class="brand" href="index.html">
           <span class="brand-mark">&gt;_</span>
-          <span class="brand-text">码上运维<small>LINUX OPS COMMUNITY</small></span>
+          <span class="brand-text">码上运维<small>LINUX OPS ENGINEERING TEAM</small></span>
         </a>
-        <p>一支 12 年一线经验的 Linux 运维团队，把生产环境里的真本事，教给想入行的你。</p>
+        <p>以运维为业，兼顾实战带教。守护系统稳定，传递实战经验。</p>
       </div>
       <div class="footer-col">
         <h4>快速导航</h4>
         <ul>
-          <li><a href="index.html#what">运维是什么</a></li>
-          <li><a href="index.html#jobs">运维分类</a></li>
-          <li><a href="courses.html">课程体系</a></li>
+          <li><a href="index.html#what">运维认知</a></li>
+          <li><a href="index.html#jobs">运维版图</a></li>
+          <li><a href="courses.html">实战课程</a></li>
           <li><a href="projects.html">项目案例</a></li>
         </ul>
       </div>
@@ -288,8 +295,8 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <p>© <span class="js-year">2026</span> 码上运维 v1.2 · 985cn.cn / 211cn.cn</p>
-      <p>站内案例均已脱敏，不涉及任何客户敏感信息；薪资数据仅供参考。</p>
+      <p>© <span class="js-year">2026</span> 码上运维 v1.3 · 985cn.cn / 211cn.cn</p>
+      <p>站内案例均已脱敏，薪资数据仅供参考。</p>
     </div>
   </footer>
 

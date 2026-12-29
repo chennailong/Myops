@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Case Studies · Twelve Years of Frontline Operations (Anonymized) | Mashang Ops</title>
+  <meta name="description" content="Twelve years of frontline operations projects from our team: a digital key platform for a German premium automaker, a CGM platform for a listed medical device company, a provincial carrier's contact center, retail, environmental IoT edge computing, and higher-education ERP — all anonymized.">
+  <meta name="keywords" content="operations case studies, Kubernetes, AWS operations, digital key platform, IoT edge computing, SRE, ops advisory">
+  <link rel="canonical" href="https://985cn.cn/en/projects.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://985cn.cn/projects.html">
+  <link rel="alternate" hreflang="en" href="https://985cn.cn/en/projects.html">
+  <link rel="alternate" hreflang="x-default" href="https://985cn.cn/projects.html">
+  <meta property="og:title" content="Case Studies · Twelve Years of Frontline Operations | Mashang Ops">
+  <meta property="og:description" content="The projects we've run are the cases we teach. All anonymized; no client details disclosed.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Mashang Ops">
+        <span class="brand-mark">&gt;_</span>
+        <span class="brand-text">Mashang Ops<small>LINUX OPS ENGINEERING TEAM</small></span>
+      </a>
+      <nav class="nav" id="siteNav" aria-label="Main navigation">
+        <a href="index.html#what">Overview</a>
+        <a href="index.html#jobs">Disciplines</a>
+        <a href="courses.html">Courses</a>
+        <a class="active" href="projects.html">Case Studies</a>
+        <a href="index.html#team">Team</a>
+        <a class="nav-cta" href="#contact">Get in Touch</a>
+      </nav>
+      <div class="lang-switch" aria-label="Language">
+        <a href="../projects.html" lang="zh-CN">中</a>
+        <a class="active" href="projects.html" lang="en">EN</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">CASE STUDIES</span>
+      <h1>Twelve years of frontline work,<br><span class="gradient-text">all anonymized</span></h1>
+      <p>From physical data centers to public cloud, from 200+ server fleets to cross-border collaboration. Every case below is anonymized: no client names, internal system names, or sensitive data appear.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- Case 1 -->
+      <article class="project reveal">
+        <div class="project-head">
+          <h2>Digital Key Platform · German Premium Automaker (BBA)</h2>
+          <span class="project-year">2022 – 2025</span>
+        </div>
+        <div class="project-role">Cross-border cloud operations · technical liaison · China project owner (PO)</div>
+        <div class="project-body">
+          <div class="project-block">
+            <h4>Background</h4>
+            <ul>
+              <li>The China-region digital key business runs in AWS; localization plans were delivered jointly with overseas headquarters</li>
+              <li>Integration with Apple, Huawei, and major Android OEM device and certificate systems, from kickoff through releases</li>
+              <li>Strict compliance, security, and ITSM workflow requirements</li>
+            </ul>
+          </div>
+          <div class="project-block">
+            <h4>What we did</h4>
+            <ul>
+              <li>Ran the AWS environment: EKS clusters, PostgreSQL, Secrets, VPC, and CloudWatch monitoring</li>
+              <li>EFK-based log collection and issue triage for 24/7 operational stability</li>
+              <li>Authored China-region technical and integration plans; worked across time zones with headquarters and domestic vendors</li>
+              <li>Fast response and technical investigation for China-market systems and customer issues</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack-pills">
+          <span>AWS</span><span>EKS</span><span>PostgreSQL</span><span>EFK</span><span>CloudWatch</span><span>Secrets</span><span>ITSM</span>
+        </div>
+      </article>
+
+      <!-- Case 2 -->
+      <article class="project reveal">
+        <div class="project-head">
+          <h2>CGM Platform · Listed Medical Device Company</h2>
+          <span class="project-year">2025 – 2026</span>
+        </div>
+        <div class="project-role">SRE · reliability · overseas cloud deployment advisor</div>
+        <div class="project-body">
+          <div class="project-block">
+            <h4>Background</h4>
+            <ul>
+              <li>A continuous glucose monitoring system linking hospital systems and Bluetooth devices, with high demands on real-time performance and stability</li>
+              <li>Operations standards, monitoring routines, and 24/7 on-call had to be built from scratch</li>
+              <li>Overseas expansion required a parallel cloud operations setup</li>
+            </ul>
+          </div>
+          <div class="project-block">
+            <h4>What we did</h4>
+            <ul>
+              <li>Evaluated a K3s + middleware + Ubuntu architecture; delivered persistent storage and one-click deployment</li>
+              <li>Built Prometheus + Grafana + DingTalk alerting, inspection routines, and 24/7 on-call</li>
+              <li>Designed Bluetooth device integration; led security remediation and hardening for hospital networks</li>
+              <li>Helped build the overseas AWS operations and deployment plan</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack-pills">
+          <span>K3s</span><span>Ubuntu</span><span>Prometheus</span><span>Grafana</span><span>DingTalk Alerting</span><span>AWS</span><span>Bluetooth Integration</span>
+        </div>
+      </article>
+
+      <!-- Case 3 -->
+      <article class="project reveal">
+        <div class="project-head">
+          <h2>Contact-Center Platform · Provincial Carrier</h2>
+          <span class="project-year">2015 – 2017</span>
+        </div>
+        <div class="project-role">Platform operations engineer · 200+ servers</div>
+        <div class="project-body">
+          <div class="project-block">
+            <h4>Background</h4>
+            <ul>
+              <li>Core hotline business for a province, with demanding concurrency and availability requirements</li>
+              <li>200+ servers; the ingress tier and monitoring needed an overall design</li>
+              <li>Containerization had to proceed without service interruption</li>
+            </ul>
+          </div>
+          <div class="project-block">
+            <h4>What we did</h4>
+            <ul>
+              <li>Designed and maintained the HA ingress architecture: Keepalived + HAProxy + Nginx</li>
+              <li>Deployed a K8s + Helm + Harbor container platform and migrated applications onto it</li>
+              <li>Built Jenkins + GitLab CI/CD pipelines and an EFK logging platform</li>
+              <li>Deployed end-to-end monitoring: Zabbix + Prometheus + Grafana</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack-pills">
+          <span>Keepalived</span><span>HAProxy</span><span>Nginx</span><span>Kubernetes</span><span>Helm</span><span>Harbor</span><span>Zabbix</span><span>Jenkins</span>
+        </div>
+      </article>
+
+      <!-- Case 4 -->
+      <article class="project reveal">
+        <div class="project-head">
+          <h2>Retail Group · Stores and E-commerce Platform</h2>
+          <span class="project-year">2017 – 2020</span>
+        </div>
+        <div class="project-role">Ops engineer · platform architecture and security</div>
+        <div class="project-body">
+          <div class="project-block">
+            <h4>Background</h4>
+            <ul>
+              <li>Retail operations across multiple provinces, with 200+ production servers</li>
+              <li>An aging ingress tier and release workflow made incident diagnosis slow</li>
+              <li>Customer-facing systems required continuous vulnerability and intrusion management</li>
+            </ul>
+          </div>
+          <div class="project-block">
+            <h4>What we did</h4>
+            <ul>
+              <li>Maintained VMware resource pools and the production server fleet</li>
+              <li>Rebuilt the ingress layer: F5 + HAProxy + Nginx + Tomcat</li>
+              <li>Deployed Zabbix active-check monitoring across three business systems</li>
+              <li>Ran vulnerability scanning and remediation for common web intrusions; established a hardening baseline</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack-pills">
+          <span>VMware</span><span>F5</span><span>HAProxy</span><span>Nginx</span><span>Tomcat</span><span>Zabbix</span><span>Docker</span><span>Hardening</span>
+        </div>
+      </article>
+
+      <!-- Case 5 -->
+      <article class="project reveal">
+        <div class="project-head">
+          <h2>Environmental IoT Platform · Edge Computing Architecture</h2>
+          <span class="project-year">2021 – 2022</span>
+        </div>
+        <div class="project-role">Ops engineer · architecture and CI/CD</div>
+        <div class="project-body">
+          <div class="project-block">
+            <h4>Background</h4>
+            <ul>
+              <li>Monitoring devices distributed nationwide: many edge nodes over varied networks</li>
+              <li>Applications had to extend from central cloud to the edge, with unified scheduling and automated releases</li>
+              <li>Multiple data paths — messaging, video streams, business data — each needing reliability</li>
+            </ul>
+          </div>
+          <div class="project-block">
+            <h4>What we did</h4>
+            <ul>
+              <li>Built a cloud-edge architecture on K8s + KubeEdge with elastic scaling for edge nodes</li>
+              <li>Designed Jenkins + GitLab automated CI/CD release pipelines</li>
+              <li>Maintained TSDB / PostgreSQL / Kafka / Redis / EFK data paths with high availability</li>
+              <li>Delivered MQTT/EMQ message ingestion and RTSP-to-WebRTC video streaming</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack-pills">
+          <span>K8s</span><span>KubeEdge</span><span>Jenkins</span><span>GitLab</span><span>Kafka</span><span>Redis</span><span>EMQ</span><span>WebRTC</span>
+        </div>
+      </article>
+
+      <!-- Case 6 -->
+      <article class="project reveal">
+        <div class="project-head">
+          <h2>ERP Systems · Multiple Universities</h2>
+          <span class="project-year">2014 – 2015</span>
+        </div>
+        <div class="project-role">Implementation and operations engineer · multi-campus rollout</div>
+        <div class="project-body">
+          <div class="project-block">
+            <h4>Background</h4>
+            <ul>
+              <li>ERP rollouts across several universities: tight timelines and varied environments</li>
+              <li>A unified architecture standard was needed to keep operations costs down</li>
+            </ul>
+          </div>
+          <div class="project-block">
+            <h4>What we did</h4>
+            <ul>
+              <li>Deployed ERP systems: Keepalived + HAProxy + Nginx + Tomcat + Oracle</li>
+              <li>Managed ESXi hosts and CentOS VMs centrally with vCenter</li>
+              <li>Wrote deployment plans, topology diagrams, and operations standards</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack-pills">
+          <span>Keepalived</span><span>HAProxy</span><span>Nginx</span><span>Tomcat</span><span>Oracle</span><span>vCenter</span><span>ESXi</span>
+        </div>
+      </article>
+
+      <div class="disclaimer reveal">
+        Company names, system names, and business data in these projects have been anonymized. They illustrate technical approaches and operations practices only, and disclose no client trade secrets.
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="contact-panel reveal">
+        <div class="contact-copy">
+          <span class="eyebrow">CONTACT</span>
+          <h2>Want the details behind a project,<br>or a second opinion on your systems?</h2>
+          <p>The trade-offs and postmortems behind a project are often worth more than the result. Whether you're weighing an advisory engagement or just want to exchange ideas, reach out.</p>
+        </div>
+        <div class="wechat-card">
+          <div class="wechat-label">WECHAT · WECHAT ID</div>
+          <div class="wechat-id">13062500490</div>
+          <button class="btn btn-primary" type="button" data-copy="13062500490">Copy WeChat ID</button>
+          <ul class="wechat-steps">
+            <li><b>01</b><span>Copy the WeChat ID above</span></li>
+            <li><b>02</b><span>Open WeChat and search the number</span></li>
+            <li><b>03</b><span>Add a note about what you need</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">&gt;_</span>
+          <span class="brand-text">Mashang Ops<small>LINUX OPS ENGINEERING TEAM</small></span>
+        </a>
+        <p>Operations is our profession; teaching is how we give back. We keep systems running and pass on what we know.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html#what">Overview</a></li>
+          <li><a href="index.html#jobs">Disciplines</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="projects.html">Case Studies</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Popular tracks</h4>
+        <ul>
+          <li><a href="courses.html#container">Container Ops · K8s</a></li>
+          <li><a href="courses.html#monitor">Monitoring Ops</a></li>
+          <li><a href="courses.html#security">Security Ops</a></li>
+          <li><a href="courses.html#database">Database Ops</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span class="js-year">2026</span> Mashang Ops v1.3 · 985cn.cn / 211cn.cn</p>
+      <p>All case studies are anonymized. Salary figures are for reference only.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
