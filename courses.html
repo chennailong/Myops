@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#ffffff">
-  <title>实战课程 · 八大运维方向与进阶 | 码上运维</title>
-  <meta name="description" content="码上运维将一线运维经验整理为九大方向的学习内容：系统、网络、安全、主机、监控、容器、中间件、数据库与云原生 SRE。每个方向列出技术要点与课程模块，支持脱产与半脱产带教。">
-  <meta name="keywords" content="Linux运维课程,运维学习路线,脱产班,半脱产班,K8s,Docker,监控运维,安全运维,数据库运维">
+  <title>实战课程 · AI 应用与本地大模型领衔的十大运维方向 | 码上运维</title>
+  <meta name="description" content="码上运维将一线经验整理为十大方向：首位是 AI 应用与本地大模型（Ollama / vLLM / RAG / Dify / AI 工作流），其后是系统、网络、安全、主机、监控、容器、中间件、数据库与云原生 SRE。含简历修改、面试演练与求职辅助。">
+  <meta name="keywords" content="AI运维,本地大模型,Ollama,vLLM,RAG,Dify,Linux运维课程,运维学习路线,脱产班,半脱产班,K8s,Docker,监控运维,安全运维,数据库运维">
   <link rel="canonical" href="https://985cn.cn/courses.html">
   <link rel="alternate" hreflang="zh-CN" href="https://985cn.cn/courses.html">
   <link rel="alternate" hreflang="en" href="https://985cn.cn/en/courses.html">
@@ -46,8 +46,9 @@
     <div class="container">
       <span class="eyebrow">COURSES</span>
       <h1>体系化实战课程<br><span class="gradient-text">按方向进阶</span></h1>
-      <p>团队将一线经验整理为九个方向的学习内容，每个方向均列明所需技术点与课程模块。班型分脱产与半脱产两种，按需选择。</p>
+      <p>团队将一线经验整理为十个方向的学习内容。AI 应用与本地大模型排在首位——这是团队投入最深的方向；其余方向各列明所需技术点与课程模块。班型分脱产与半脱产两种，按需选择。</p>
       <div class="course-jump">
+        <a href="#ai">AI 应用与本地大模型</a>
         <a href="#sys">系统运维</a>
         <a href="#network">网络运维</a>
         <a href="#security">安全运维</a>
@@ -86,6 +87,52 @@
   <!-- 课程详情 -->
   <section class="section" style="padding-top:20px;">
     <div class="container">
+
+      <!-- AI 应用与本地大模型（首位） -->
+      <article class="course-block reveal" id="ai">
+        <div class="course-head">
+          <span class="job-ico">🤖</span>
+          <div>
+            <h2>AI 应用与本地大模型</h2>
+            <span class="en">AI IN OPS · 团队投入最深的方向 · 全部课程首位</span>
+          </div>
+        </div>
+        <p class="course-desc">十二年一线运维积累叠加 AI 重度使用：从在自有服务器部署本地大模型，到把 AI 嵌入故障排查、脚本编写、日志分析、文档与报告的日常流程。不要求算法背景，重在上手可用、算得清账、落得进生产。</p>
+        <div class="course-grid">
+          <div class="course-col">
+            <h4>需要掌握的技术点</h4>
+            <ul>
+              <li>本地大模型部署：Ollama / vLLM / llama.cpp，从笔记本到 GPU 服务器</li>
+              <li>模型选型与量化：DeepSeek / Qwen / Llama 系列，GGUF / AWQ 与显存估算</li>
+              <li>知识库与 RAG：Embedding、向量库（pgvector / Milvus）、切分与召回调优</li>
+              <li>私有化 AI 平台：Dify / Open WebUI / FastGPT 部署，API 网关与权限</li>
+              <li>AI 辅助运维：用 AI 写脚本、读日志、排故障、生成巡检报告与方案文档</li>
+              <li>AI 自动工作流：告警摘要、值班助手、工单分类、故障自动复盘</li>
+              <li>AI 基础设施：GPU 驱动 / CUDA、推理服务监控与扩缩容、Token 成本与并发调优</li>
+              <li>AI 安全与合规：内网私有化、数据脱敏、提示注入防护、输出审计</li>
+            </ul>
+          </div>
+          <div class="course-col">
+            <h4>课程模块</h4>
+            <ul>
+              <li>环境准备：Linux + GPU 驱动 + CUDA + 容器化推理环境</li>
+              <li>本地大模型实战：Ollama / vLLM 部署 DeepSeek、Qwen，Open WebUI 接入</li>
+              <li>知识库 RAG：企业文档入库、向量检索与效果调优</li>
+              <li>AI × 运维场景：故障排查、日志分析、脚本生成、日报周报自动化</li>
+              <li>智能体与工作流：告警值班助手、自动复盘、多模型协同</li>
+              <li>结课项目：为企业搭建内网可用的 AI 知识库与运维助手</li>
+            </ul>
+          </div>
+        </div>
+        <div class="course-meta">
+          <span class="meta-pill"><b>脱产</b> 8 周</span>
+          <span class="meta-pill"><b>半脱产</b> 14 周</span>
+          <span class="meta-pill hot">团队重点方向</span>
+          <span class="meta-pill">无需 AI 基础</span>
+          <span class="meta-pill">不限方向 · 建议首选</span>
+          <a class="job-link" href="#contact" style="margin-left:auto;">咨询该方向</a>
+        </div>
+      </article>
 
       <!-- 系统运维 -->
       <article class="course-block reveal" id="sys">
@@ -481,12 +528,13 @@
     </div>
   </section>
 
-  <!-- 带教保障 -->
+  <!-- 带教与求职支持 -->
   <section class="section section-alt">
     <div class="container">
       <div class="section-head center reveal">
         <span class="eyebrow">HOW IT WORKS</span>
-        <h2>带教如何<span class="gradient-text">落到实处</span></h2>
+        <h2>带教与求职支持，<span class="gradient-text">落在实处</span></h2>
+        <p>从动手环境到面试桌前，每一步都有具体安排。</p>
       </div>
       <div class="perks-grid">
         <div class="perk reveal">
@@ -504,10 +552,20 @@
           <h3>1 对 1 规划</h3>
           <p>依据基础与目标，建议方向与学习节奏。</p>
         </div>
-        <div class="perk reveal reveal-delay-3">
-          <div class="ico">📄</div>
-          <h3>简历与面试辅导</h3>
-          <p>以项目为核心梳理经历，把会做的事讲清楚。</p>
+        <div class="perk reveal">
+          <div class="ico">📝</div>
+          <h3>简历修改</h3>
+          <p>逐条打磨简历：把项目写清、把能力写明、把与目标岗位的匹配点亮出来。</p>
+        </div>
+        <div class="perk reveal reveal-delay-1">
+          <div class="ico">🎤</div>
+          <h3>面试演练</h3>
+          <p>按目标岗位做模拟面试，当场复盘答法与盲区，练到不怯场。</p>
+        </div>
+        <div class="perk reveal reveal-delay-2">
+          <div class="ico">🤝</div>
+          <h3>求职辅助</h3>
+          <p>岗位筛选建议、投递节奏与入职后答疑，陪你把最后一步走稳。</p>
         </div>
       </div>
     </div>
@@ -557,7 +615,7 @@
       <div class="footer-col">
         <h4>热门方向</h4>
         <ul>
-          <li><a href="courses.html#container">容器运维 · K8s</a></li>
+          <li><a href="courses.html#ai">AI 应用与本地大模型</a></li>
           <li><a href="courses.html#monitor">监控运维</a></li>
           <li><a href="courses.html#security">安全运维</a></li>
           <li><a href="courses.html#database">数据库运维</a></li>
@@ -565,7 +623,7 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <p>© <span class="js-year">2026</span> 码上运维 v1.3 · 985cn.cn / 211cn.cn</p>
+      <p>© <span class="js-year">2026</span> 码上运维 v1.4 · 985cn.cn / 211cn.cn</p>
       <p>站内案例均已脱敏，薪资数据仅供参考。</p>
     </div>
   </footer>

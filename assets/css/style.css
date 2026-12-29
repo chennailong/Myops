@@ -717,6 +717,13 @@ img, svg { display: block; }
 
 .job-card { display: flex; flex-direction: column; padding: 26px 24px; }
 
+.job-card.featured {
+  border-color: rgba(37, 99, 235, 0.32);
+  background: linear-gradient(180deg, rgba(37, 99, 235, 0.045), #ffffff 60%);
+}
+
+.job-card.featured:hover { border-color: var(--accent); }
+
 .job-card .job-top {
   display: flex;
   align-items: center;
@@ -1320,8 +1327,20 @@ img, svg { display: block; }
 
 .perks-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 16px;
+}
+
+.support-head {
+  margin: 46px 0 18px;
+  text-align: center;
+}
+
+.support-head h3 {
+  font-size: clamp(19px, 2.2vw, 25px);
+  font-weight: 750;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
 }
 
 .perk {

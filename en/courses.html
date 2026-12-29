@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#ffffff">
-  <title>Courses · Eight Ops Tracks and an Advanced Path | Mashang Ops</title>
-  <meta name="description" content="Our ops team turns frontline experience into nine tracks: system, network, security, host, monitoring, container, middleware, database, and cloud-native SRE. Each lists the skills and modules covered, with full-time and part-time options.">
-  <meta name="keywords" content="Linux operations courses, ops learning path, Kubernetes, Docker, monitoring, security operations, database operations, SRE">
+  <title>Courses · Ten Ops Tracks Led by AI &amp; Local LLMs | Mashang Ops</title>
+  <meta name="description" content="Our ops team turns frontline experience into ten tracks. First is AI &amp; local large models (Ollama / vLLM / RAG / Dify / AI workflows), followed by system, network, security, host, monitoring, container, middleware, database, and cloud-native SRE — plus resume editing, mock interviews, and job search support.">
+  <meta name="keywords" content="AI operations, local LLM, Ollama, vLLM, RAG, Dify, Linux operations courses, ops learning path, Kubernetes, Docker, monitoring, security operations, database operations, SRE">
   <link rel="canonical" href="https://985cn.cn/en/courses.html">
   <link rel="alternate" hreflang="zh-CN" href="https://985cn.cn/courses.html">
   <link rel="alternate" hreflang="en" href="https://985cn.cn/en/courses.html">
@@ -46,8 +46,9 @@
     <div class="container">
       <span class="eyebrow">COURSES</span>
       <h1>Structured, hands-on courses<br><span class="gradient-text">by discipline</span></h1>
-      <p>Our team distills frontline experience into nine tracks. Each one lists the skills required and the modules covered. Choose full-time or part-time as it suits you.</p>
+      <p>Our team distills frontline experience into ten tracks — starting with AI and local large models, the area we invest in most. Each track lists the skills required and the modules covered. Choose full-time or part-time as it suits you.</p>
       <div class="course-jump">
+        <a href="#ai">AI &amp; Local LLMs</a>
         <a href="#sys">System Ops</a>
         <a href="#network">Network Ops</a>
         <a href="#security">Security Ops</a>
@@ -86,6 +87,52 @@
   <!-- Tracks -->
   <section class="section" style="padding-top:20px;">
     <div class="container">
+
+      <!-- AI & Local LLMs (first) -->
+      <article class="course-block reveal" id="ai">
+        <div class="course-head">
+          <span class="job-ico">🤖</span>
+          <div>
+            <h2>AI &amp; Local Large Models</h2>
+            <span class="en">AI IN OPS · OUR DEEPEST FOCUS · FIRST ON EVERY PATH</span>
+          </div>
+        </div>
+        <p class="course-desc">Twelve years of ops experience, amplified by heavy day-to-day use of AI: from running local large models on your own servers to weaving AI into troubleshooting, scripting, log analysis, documentation, and reporting. No algorithm background needed — what matters is getting it working, keeping the numbers sane, and shipping it to production.</p>
+        <div class="course-grid">
+          <div class="course-col">
+            <h4>Skills you'll need</h4>
+            <ul>
+              <li>Local LLM deployment: Ollama / vLLM / llama.cpp, from a laptop to a GPU server</li>
+              <li>Model selection and quantization: DeepSeek / Qwen / Llama, GGUF / AWQ, VRAM sizing</li>
+              <li>Knowledge bases and RAG: embeddings, vector stores (pgvector / Milvus), chunking and retrieval tuning</li>
+              <li>Self-hosted AI platforms: Dify / Open WebUI / FastGPT, API gateway and access control</li>
+              <li>AI-assisted ops: drafting scripts, reading logs, diagnosing issues, writing inspection reports and design docs with AI</li>
+              <li>AI workflows: alert summaries, on-call assistant, ticket triage, automated postmortems</li>
+              <li>AI infrastructure: GPU drivers / CUDA, inference monitoring and scaling, token cost and concurrency tuning</li>
+              <li>AI security and compliance: private deployment, data masking, prompt-injection defense, output auditing</li>
+            </ul>
+          </div>
+          <div class="course-col">
+            <h4>Modules</h4>
+            <ul>
+              <li>Setup: Linux + GPU drivers + CUDA + containerized inference</li>
+              <li>Local LLMs in practice: deploy DeepSeek and Qwen with Ollama / vLLM, connect Open WebUI</li>
+              <li>Knowledge base RAG: ingest company documents, vector search, quality tuning</li>
+              <li>AI × ops scenarios: troubleshooting, log analysis, script generation, automated reporting</li>
+              <li>Agents and workflows: alert assistant, automated postmortems, multi-model collaboration</li>
+              <li>Capstone: an on-prem AI knowledge base and ops assistant for a real team</li>
+            </ul>
+          </div>
+        </div>
+        <div class="course-meta">
+          <span class="meta-pill"><b>Full-time</b> 8 weeks</span>
+          <span class="meta-pill"><b>Part-time</b> 14 weeks</span>
+          <span class="meta-pill hot">Deepest team focus</span>
+          <span class="meta-pill">No AI background required</span>
+          <span class="meta-pill">Recommended first, for everyone</span>
+          <a class="job-link" href="#contact" style="margin-left:auto;">Ask about this track</a>
+        </div>
+      </article>
 
       <!-- System Ops -->
       <article class="course-block reveal" id="sys">
@@ -486,7 +533,8 @@
     <div class="container">
       <div class="section-head center reveal">
         <span class="eyebrow">HOW IT WORKS</span>
-        <h2>How the <span class="gradient-text">training works</span></h2>
+        <h2>Training and job support, <span class="gradient-text">made concrete</span></h2>
+        <p>From hands-on labs to the interview table, every step has a plan.</p>
       </div>
       <div class="perks-grid">
         <div class="perk reveal">
@@ -504,10 +552,20 @@
           <h3>1-on-1 planning</h3>
           <p>A track and pace matched to your background and goals.</p>
         </div>
-        <div class="perk reveal reveal-delay-3">
-          <div class="ico">📄</div>
-          <h3>Resume &amp; interview coaching</h3>
-          <p>We frame your experience around projects, so you can explain what you've done.</p>
+        <div class="perk reveal">
+          <div class="ico">📝</div>
+          <h3>Resume editing</h3>
+          <p>Line-by-line polish: state projects clearly, spell out your skills, and surface what matches the target role.</p>
+        </div>
+        <div class="perk reveal reveal-delay-1">
+          <div class="ico">🎤</div>
+          <h3>Mock interviews</h3>
+          <p>Role-specific mock interviews with instant debriefs — practice until the nerves are gone.</p>
+        </div>
+        <div class="perk reveal reveal-delay-2">
+          <div class="ico">🤝</div>
+          <h3>Job search support</h3>
+          <p>Role screening advice, an application cadence, and post-onboarding Q&amp;A — we stay with you through the last mile.</p>
         </div>
       </div>
     </div>
@@ -557,7 +615,7 @@
       <div class="footer-col">
         <h4>Popular tracks</h4>
         <ul>
-          <li><a href="courses.html#container">Container Ops · K8s</a></li>
+          <li><a href="courses.html#ai">AI &amp; Local LLMs</a></li>
           <li><a href="courses.html#monitor">Monitoring Ops</a></li>
           <li><a href="courses.html#security">Security Ops</a></li>
           <li><a href="courses.html#database">Database Ops</a></li>
@@ -565,7 +623,7 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <p>© <span class="js-year">2026</span> Mashang Ops v1.3 · 985cn.cn / 211cn.cn</p>
+      <p>© <span class="js-year">2026</span> Mashang Ops v1.4 · 985cn.cn / 211cn.cn</p>
       <p>All case studies are anonymized. Salary figures are for reference only.</p>
     </div>
   </footer>
