@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>项目案例 · 一线运维团队做过的那些大型项目 | 码上运维</title>
+  <meta name="description" content="12 年一线运维团队的真实项目案例：BBA 某国际车企数字钥匙平台、上市医疗器械企业动态血糖平台、省级运营商呼叫中心、大型连锁零售集团、环保物联网边缘计算平台等（均已脱敏）。">
+  <meta name="keywords" content="运维项目案例,运维实战,K8s项目,AWS运维,车企数字钥匙,物联网运维,SRE案例">
+  <link rel="canonical" href="https://985cn.cn/projects.html">
+  <meta property="og:title" content="项目案例 | 码上运维">
+  <meta property="og:description" content="我们做过的项目，就是你课堂上的案例。全部脱敏，不涉及客户敏感信息。">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="码上运维">
+        <span class="brand-mark">&gt;_</span>
+        <span class="brand-text">码上运维<small>LINUX OPS COMMUNITY</small></span>
+      </a>
+      <nav class="nav" id="siteNav" aria-label="主导航">
+        <a href="index.html#what">运维是什么</a>
+        <a href="index.html#jobs">运维分类</a>
+        <a href="courses.html">课程体系</a>
+        <a class="active" href="projects.html">项目案例</a>
+        <a href="index.html#team">关于团队</a>
+        <a class="nav-cta" href="#contact">加微信咨询</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">CASE STUDIES</span>
+      <h1>我们做过的项目，<br>就是<span class="gradient-text">你课堂上的案例</span></h1>
+      <p>从物理机房到公有云，从 200+ 台服务器到跨国协作——所有案例均已脱敏处理，不出现任何客户名称、内部系统名与敏感数据。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- 案例 1 -->
+      <article class="project reveal">
+        <div class="project-head">
+          <h2>BBA 某国际车企 · 数字钥匙平台</h2>
+          <span class="project-year">2022 – 2025</span>
+        </div>
+        <div class="project-role">跨国云平台运维 · 技术对接 · 中国区项目负责人（PO）角色</div>
+        <div class="project-body">
+          <div class="project-block">
+            <h4>背景与挑战</h4>
+            <ul>
+              <li>中国区数字钥匙业务运行在 AWS 云端，需要与海外总部协同完成本地化技术方案</li>
+              <li>对接 Apple、华为及主流安卓手机厂商的设备与证书体系，推进立项与版本迭代</li>
+              <li>需要满足严格的合规、安全与 ITSM 工单流程要求</li>
+            </ul>
+          </div>
+          <div class="project-block">
+            <h4>我们的工作</h4>
+            <ul>
+              <li>维护 AWS 环境：EKS 集群、PostgreSQL、Secrets、VPC、CloudWatch 监控</li>
+              <li>基于 EFK 的日志采集与问题定位，保障 7×24 业务稳定运行</li>
+              <li>制定中国区技术实施方案与集成方案，跨时区与海外总部、国内厂商高效协作</li>
+              <li>负责中国市场系统环境与客诉问题的快速响应和技术排查</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack-pills">
+          <span>AWS</span><span>EKS</span><span>PostgreSQL</span><span>EFK</span><span>CloudWatch</span><span>Secrets</span><span>ITSM</span>
+        </div>
+      </article>
+
+      <!-- 案例 2 -->
+      <article class="project reveal">
+        <div class="project-head">
+          <h2>上市医疗器械企业 · 动态血糖（CGM）平台</h2>
+          <span class="project-year">2025 – 2026</span>
+        </div>
+        <div class="project-role">SRE · 稳定性保障 · 海外云部署顾问</div>
+        <div class="project-body">
+          <div class="project-block">
+            <h4>背景与挑战</h4>
+            <ul>
+              <li>动态血糖监测系统连接院内系统与蓝牙设备，对实时性与稳定性要求极高</li>
+              <li>需要从零建立运维规范、监控巡检与 7×24 值班制度</li>
+              <li>业务出海，需要同步建设海外云运维体系</li>
+            </ul>
+          </div>
+          <div class="project-block">
+            <h4>我们的工作</h4>
+            <ul>
+              <li>调研 K3s + 中间件 + Ubuntu 架构，落地持久化存储与一键部署方案</li>
+              <li>建立 Prometheus + Grafana + 钉钉告警的监控巡检体系与 7×24 值班制度</li>
+              <li>制定蓝牙设备对接方案，主导院内安全漏洞修复与加固执行</li>
+              <li>协助建设海外 AWS 云运维体系与部署方案</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack-pills">
+          <span>K3s</span><span>Ubuntu</span><span>Prometheus</span><span>Grafana</span><span>钉钉告警</span><span>AWS</span><span>蓝牙设备接入</span>
+        </div>
+      </article>
+
+      <!-- 案例 3 -->
+      <article class="project reveal">
+        <div class="project-head">
+          <h2>某省级运营商 · 呼叫中心（热线）平台</h2>
+          <span class="project-year">2015 – 2017</span>
+        </div>
+        <div class="project-role">平台运维工程师 · 200+ 服务器规模</div>
+        <div class="project-body">
+          <div class="project-block">
+            <h4>背景与挑战</h4>
+            <ul>
+              <li>省级热线类核心业务，高并发、高可用要求极高</li>
+              <li>200+ 台服务器规模，接入层与监控体系需要整体规划</li>
+              <li>需要在不中断业务的前提下推进容器化改造</li>
+            </ul>
+          </div>
+          <div class="project-block">
+            <h4>我们的工作</h4>
+            <ul>
+              <li>设计并维护 Keepalived + HAProxy + Nginx 高可用接入架构</li>
+              <li>落地 K8s + Helm + Harbor 容器化平台，推动应用上容器</li>
+              <li>建设 Jenkins + GitLab CI/CD 流水线与 EFK 日志平台</li>
+              <li>部署 Zabbix + Prometheus + Grafana 全链路监控</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack-pills">
+          <span>Keepalived</span><span>HAProxy</span><span>Nginx</span><span>Kubernetes</span><span>Helm</span><span>Harbor</span><span>Zabbix</span><span>Jenkins</span>
+        </div>
+      </article>
+
+      <!-- 案例 4 -->
+      <article class="project reveal">
+        <div class="project-head">
+          <h2>某大型连锁零售集团 · 门店与电商平台</h2>
+          <span class="project-year">2017 – 2020</span>
+        </div>
+        <div class="project-role">运维工程师 · 平台架构与安全</div>
+        <div class="project-body">
+          <div class="project-block">
+            <h4>背景与挑战</h4>
+            <ul>
+              <li>零售业务遍布多省门店，生产环境服务器 200+ 台</li>
+              <li>接入层与发布流程老旧，故障排查效率低</li>
+              <li>对外业务，安全漏洞与入侵风险需要常态化治理</li>
+            </ul>
+          </div>
+          <div class="project-block">
+            <h4>我们的工作</h4>
+            <ul>
+              <li>维护 VMware 虚拟化资源池与生产服务器群</li>
+              <li>重构接入层架构：F5 + HAProxy + Nginx + Tomcat</li>
+              <li>搭建 Zabbix 主动模式监控体系，覆盖三大业务系统</li>
+              <li>开展安全漏洞检测与常见 Web 入侵排查修复，建立防护基线</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack-pills">
+          <span>VMware</span><span>F5</span><span>HAProxy</span><span>Nginx</span><span>Tomcat</span><span>Zabbix</span><span>Docker</span><span>安全加固</span>
+        </div>
+      </article>
+
+      <!-- 案例 5 -->
+      <article class="project reveal">
+        <div class="project-head">
+          <h2>某环保物联网平台 · 边缘计算架构</h2>
+          <span class="project-year">2021 – 2022</span>
+        </div>
+        <div class="project-role">运维工程师 · 架构方案与 CI/CD</div>
+        <div class="project-body">
+          <div class="project-block">
+            <h4>背景与挑战</h4>
+            <ul>
+              <li>环保监测设备分布在各地，边缘节点数量多、网络环境复杂</li>
+              <li>应用需要从中心云延伸到边缘侧，实现统一调度与自动发布</li>
+              <li>消息、视频流与业务数据链路多，保障难度大</li>
+            </ul>
+          </div>
+          <div class="project-block">
+            <h4>我们的工作</h4>
+            <ul>
+              <li>基于 K8s + KubeEdge 构建云边协同架构，实现边缘节点弹性伸缩</li>
+              <li>设计 Jenkins + GitLab 自动化 CI/CD 发布流水线</li>
+              <li>维护 TSDB / PostgreSQL / Kafka / Redis / EFK 数据链路与高可用</li>
+              <li>落地 MQTT/EMQ 消息接入与 RTSP 转 WebRTC 视频流方案</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack-pills">
+          <span>K8s</span><span>KubeEdge</span><span>Jenkins</span><span>GitLab</span><span>Kafka</span><span>Redis</span><span>EMQ</span><span>WebRTC</span>
+        </div>
+      </article>
+
+      <!-- 案例 6 -->
+      <article class="project reveal">
+        <div class="project-head">
+          <h2>多所高校 · ERP 系统实施与运维</h2>
+          <span class="project-year">2014 – 2015</span>
+        </div>
+        <div class="project-role">实施与运维工程师 · 多校区部署</div>
+        <div class="project-body">
+          <div class="project-block">
+            <h4>背景与挑战</h4>
+            <ul>
+              <li>面向多所高校的 ERP 系统部署，节奏紧、环境差异大</li>
+              <li>需要统一架构标准，降低后续运维成本</li>
+            </ul>
+          </div>
+          <div class="project-block">
+            <h4>我们的工作</h4>
+            <ul>
+              <li>完成 ERP 系统部署：Keepalived + HAProxy + Nginx + Tomcat + Oracle</li>
+              <li>使用 vCenter 集中管理 ESXi 宿主机与 CentOS 虚拟机</li>
+              <li>编写部署方案、拓扑图与运维规范文档</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stack-pills">
+          <span>Keepalived</span><span>HAProxy</span><span>Nginx</span><span>Tomcat</span><span>Oracle</span><span>vCenter</span><span>ESXi</span>
+        </div>
+      </article>
+
+      <div class="disclaimer reveal">
+        以上项目涉及的企业名称、系统名称与业务数据均已脱敏处理，仅用于展示技术方案与运维方法论，不涉及任何客户商业秘密。
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="contact-panel reveal">
+        <div class="contact-copy">
+          <span class="eyebrow">CONTACT</span>
+          <h2>想听更细的项目复盘？<br>加微信聊</h2>
+          <p>每个项目背后都有大量可以讲一天的细节：怎么扛住大促流量、怎么在跨国团队中推进方案、怎么从零搭一套监控。这些都会成为你课堂上最生动的教材。备注「运维咨询」，免费领取《Linux 运维学习路线图》与课程大纲。</p>
+        </div>
+        <div class="wechat-card">
+          <div class="wechat-label">WECHAT · 微信咨询</div>
+          <div class="wechat-id">13062500490</div>
+          <button class="btn btn-primary" type="button" data-copy="13062500490">复制微信号</button>
+          <ul class="wechat-steps">
+            <li><b>01</b><span>点击上方按钮复制微信号</span></li>
+            <li><b>02</b><span>打开微信 → 添加朋友 → 搜索该号码</span></li>
+            <li><b>03</b><span>备注「运维咨询」，领取学习资料</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">&gt;_</span>
+          <span class="brand-text">码上运维<small>LINUX OPS COMMUNITY</small></span>
+        </a>
+        <p>一支 12 年一线经验的 Linux 运维团队，把生产环境里的真本事，教给想入行的你。</p>
+      </div>
+      <div class="footer-col">
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="index.html#what">运维是什么</a></li>
+          <li><a href="index.html#jobs">运维分类</a></li>
+          <li><a href="courses.html">课程体系</a></li>
+          <li><a href="projects.html">项目案例</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>热门方向</h4>
+        <ul>
+          <li><a href="courses.html#container">容器运维 · K8s</a></li>
+          <li><a href="courses.html#monitor">监控运维</a></li>
+          <li><a href="courses.html#security">安全运维</a></li>
+          <li><a href="courses.html#database">数据库运维</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span class="js-year">2026</span> 码上运维 · 985cn.cn / 211cn.cn</p>
+      <p>站内案例均已脱敏，不涉及任何客户敏感信息；薪资数据仅供参考。</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
