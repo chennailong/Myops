@@ -1,5 +1,5 @@
 /* ==========================================================================
-   码上运维 · 全站样式（v1.2 白色简约主题）
+   LinuxTech · 全站样式（白色简约主题，v1.6 起品牌标为红帽）
    ========================================================================== */
 
 :root {
@@ -16,6 +16,7 @@
   --accent-2: #0ea5e9;
   --accent-3: #10b981;
   --grad: linear-gradient(120deg, #2563eb 0%, #0ea5e9 48%, #10b981 100%);
+  --brand-grad: linear-gradient(135deg, #ef4444 0%, #f97316 100%);
   --grad-soft: linear-gradient(120deg, rgba(37, 99, 235, 0.08), rgba(14, 165, 233, 0.08) 48%, rgba(16, 185, 129, 0.1));
   --radius: 18px;
   --radius-sm: 12px;
@@ -102,15 +103,17 @@ img, svg { display: block; }
   width: 38px;
   height: 38px;
   border-radius: 11px;
-  background: var(--grad);
+  background: var(--brand-grad);
   display: grid;
   place-items: center;
-  font-family: var(--mono);
-  font-weight: 800;
-  font-size: 14px;
   color: #ffffff;
-  letter-spacing: -1px;
-  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.28);
+  box-shadow: 0 6px 16px rgba(239, 68, 68, 0.28);
+}
+
+.brand-mark svg {
+  width: 24px;
+  height: 24px;
+  display: block;
 }
 
 .brand-text {

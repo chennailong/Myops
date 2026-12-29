@@ -1,4 +1,4 @@
-/* 码上运维 · 全站交互脚本 */
+/* LinuxTech · 全站交互脚本 */
 (function () {
   "use strict";
 
