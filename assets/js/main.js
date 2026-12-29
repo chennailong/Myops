@@ -188,7 +188,7 @@
           var dx = a.x - b.x, dy = a.y - b.y;
           var d = Math.sqrt(dx * dx + dy * dy);
           if (d < linkDist) {
-            ctx.strokeStyle = "rgba(129, 140, 248, " + (0.22 * (1 - d / linkDist)).toFixed(3) + ")";
+            ctx.strokeStyle = "rgba(37, 99, 235, " + (0.16 * (1 - d / linkDist)).toFixed(3) + ")";
             ctx.lineWidth = 1;
             ctx.beginPath();
             ctx.moveTo(a.x, a.y);
@@ -197,7 +197,7 @@
           }
         }
 
-        ctx.fillStyle = "rgba(125, 211, 252, 0.85)";
+        ctx.fillStyle = "rgba(16, 185, 129, 0.7)";
         ctx.beginPath();
         ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
         ctx.fill();
